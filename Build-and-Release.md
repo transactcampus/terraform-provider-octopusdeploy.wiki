@@ -7,11 +7,13 @@
 ### Setup GitHub Actions for release
 
 * Setup GPG key
-	* Install [GnuPG1](https://formulae.brew.sh/formula/gnupg@1.4) on your local machine. **NOTE**: GPG key must be generated via GPG1. The sign will not work with GPG2!
+	* Install [GnuPG1](https://formulae.brew.sh/formula/gnupg@1.4) on your local machine.
     * [Generate GPG Key with Passphrase](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-gpg-key). Be sure to copy Passphrase somewhere.
 	* [Copy private GPG Key to clipboard](https://github.com/crazy-max/ghaction-import-gpg#prerequisites)
 	* Set `GPG_PRIVATE_KEY` secret in GitHub repository.
 	* Set `PASSPHRASE` secret in GitHub repository
+
+**NOTE**: GPG key must be generated via GPG1. The sign will not work with GPG2!
 
 ### Release
 
