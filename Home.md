@@ -3,6 +3,8 @@ The current repository is the fork of the official [terraform-provider-octopusde
 **Note**: All Transact release versions contain `-tc` prefix.
 
 Transact release version difference:
-* Contains Runbook and Runbook processes.
-* Contains Transact Jira Gateway.
+* Added `runbook` and `runbook_process` resources.
+* Added Transact Jira Gateway.
+* Fixed `sort_order` option for `environment` resource.
+* Fixed updating of `Octopus.Script` step action. Terraform tries to add `Octopus.Script` step action as new action every time on `terraform apply` what causes the error.
 * Uses [Transact go-octopusdeploy](https://github.com/transactcampus/go-octopusdeploy) go dependency instead of the official [go-octopusdeploy](https://github.com/OctopusDeploy/go-octopusdeploy) dependency.
