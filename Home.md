@@ -1,6 +1,6 @@
 The current repository is the fork of the official [terraform-provider-octopusdeploy](https://github.com/OctopusDeployLabs/terraform-provider-octopusdeploy). It contains the official and Transact (custom) releases.
 
-**Note**: All Transact release versions contain `-tc` prefix.
+**Note**: All Transact release versions contain `-tc{v}` suffix.
 
 Transact release version difference:
 * FIX: Added `worker_pool_id` attribute to `run_script_action`.
